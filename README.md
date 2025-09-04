@@ -1,0 +1,1 @@
+This .ipynb file contains an algorithm implemented in Python using Jupyter Notebook. It's easy to follow and well-commented for beginners to understand the logic step by step. Ideal for learning, experimenting, or building on top of the algorithm.
